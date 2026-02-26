@@ -1,0 +1,479 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+body {
+    background-image: url("https://i.pinimg.com/1200x/c1/4e/5e/c14e5e49111d93fd41fa3b97376a8c70.jpg");
+    background-size: cover;
+}
+
+.wrapper {
+    width: 100%;
+    position: relative;
+}
+
+.portfolio {
+    height: 130vh;
+    width: 100%;
+}
+
+.portfolio img {
+    height: 100%;
+    width: 100%;
+}
+
+.portfolio .top {
+    height: 12vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.topnav {
+    height: 8vh;
+    width: 80%;
+    background-color: #FFFFFF;
+    border-radius: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.topnav .navleft {
+    background-color: white;
+    height: 6vh;
+    width: 12%;
+    margin-left: 15px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.navleft .circle {
+    background-color: #F07552;
+    height: 6vh;
+    width: 6vh;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.navleft .circle h1 {
+    color: white;
+    font-size: 20px;
+}
+
+.navleft h1 {
+    font-size: 30px;
+    color: #F07552;
+}
+
+.topnav .navmid {
+    height: 6vh;
+    width: 50%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navmid h1 {
+    font-size: 15px;
+}
+
+.navmid h1 span {
+    color: #FE704A;
+}
+
+.topnav .navright {
+    height: 6vh;
+    width: 12%;
+    margin-right: 15px;
+}
+
+.navright .oval {
+    height: 6vh;
+    width: 100%;
+    background-color: #F07552;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.oval h1 {
+    color: white;
+    font-size: 15px;
+}
+
+.portfolio .hero {
+    height: 90vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.hero .heroleft {
+    height: 70vh;
+    width: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.heroleft .herocircle {
+    height: 40vh;
+    width: 40vh;
+    border-radius: 50%;
+}
+
+.herocircle img {
+    height: 40vh;
+    width: 40vh;
+    border-radius: 50%;
+    border: 3.1px solid;
+    border-color: #FE704A;
+    object-fit: cover;
+    padding: 5px;
+}
+
+.hero .heroright {
+    height: 70vh;
+    width: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.heroright .aboutme {
+    height: 8vh;
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+
+}
+
+.heroright .aboutmecircle {
+    background-color: #1D1F2C;
+    height: 6vh;
+    width: 20vh;
+    border-radius: 30px;
+    border: 3.1px solid;
+    border-color: #FE704A;
+}
+
+.aboutmecircle h1 {
+    color: white;
+    font-size: 12px;
+    margin-top: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.heroright .name {
+    height: 8vh;
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.name h1 {
+    color: white;
+    font-size: 25px;
+}
+
+.heroright .role {
+    height: 15vh;
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.role h1 {
+    color: white;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.heroright .description {
+    height: 20vh;
+    width: 100%;
+}
+
+.description h1 {
+    color: white;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.heroright .action {
+    height: 8vh;
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    gap: 50px;
+    align-items: center;
+}
+
+.action .view {
+    background-color: #FE704A;
+    height: 7vh;
+    width: 30vh;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+
+.view h1 {
+    color: white;
+    font-size: 18px;
+}
+
+.action .get {
+    background-color: #FE704A;
+    height: 7vh;
+    width: 30vh;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+
+.get h1 {
+    color: white;
+    font-size: 18px;
+}
+
+.portfolio .footer {
+    height: 55vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction: column;
+}
+
+.footer .footertop {
+    height: 40vh;
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footertop .foottopleft {
+    height: 100%;
+    width: 34%;
+}
+
+.foottopleft .lefttop {
+    height: 15vh;
+    width: 100%;
+    gap: 10px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.lefttop .box {
+    background-color: #FE704A;
+    height: 8vh;
+    width: 8vh;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.lefttop .box h1 {
+    color: white;
+    font-size: 20px;
+}
+
+.lefttop h1 {
+    font-size: 40px;
+    font-weight: 500;
+    color: #FE704A;
+}
+
+.foottopleft .leftbottom {
+    height: 25vh;
+    width: 100%;
+}
+
+.leftbottom h1 {
+    color: white;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.footertop .foottopmid {
+    height: 100%;
+    width: 33%;
+}
+
+.foottopmid .midtop {
+    height: 7vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.foottopmid .midtop h1 {
+    color: white;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.foottopmid .midbottom {
+    height: 33vh;
+    width: 100%;
+    display: flex;
+    padding-top: 10px;
+    gap: 10px;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding-left: 127px;
+    flex-direction: column;
+}
+
+.foottopmid .midbottom h1 {
+    color: white;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.foottopmid h1 span {
+    color: #FE704A; 
+}
+
+.footertop .foottopright {
+    height: 100%;
+    width: 33%;
+}
+
+.foottopright .righttop {
+    height: 7vh;
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.righttop h1 {
+    color: white;
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.foottopright .mail {
+    height: 7vh;
+    width: 100%;
+    gap: 20px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.mail i {
+    font-size: 20px;
+    color: #FE704A;
+}
+
+.mail h1 {
+    color: white;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.foottopright .linkedin {
+    height: 7vh;
+    width: 100%;
+    gap: 20px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.linkedin i {
+    font-size: 24px;
+    color: #FE704A;
+}
+
+.linkedin h1 {
+    color: white;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.foottopright .behance {
+    height: 7vh;
+    width: 100%;
+    gap: 19px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.behance i {
+    font-size: 20px;
+    color: #FE704A;
+}
+
+.behance h1 {
+    color: white;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.foottopright .dribble {
+    height: 7vh;
+    width: 100%;
+    gap: 20px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.dribble i {
+    font-size: 21px;
+    color: #FE704A;
+}
+
+.dribble h1 {
+    color: white;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.footer .footerbottom {
+    height: 15vh;
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footerbottom h1 {
+    color: white;
+    font-size: 20px;
+    font-weight: 400;
+}
